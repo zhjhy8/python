@@ -1,0 +1,38 @@
+{
+  "在线观看": [
+    {
+      "name": "B站站内检索",
+      "status": "站内搜索",
+      "url": "https://bilibili.com{title}"
+    },
+    {
+      "name": "YouTube检索",
+      "status": "站内搜索",
+      "url": "https://youtube.com{title}"
+    }
+  ],
+  "云盘搜索": [
+    {
+      "name": "自定义云盘源1",
+      "status": "可配置",
+      "url": "https://example.com{title}"
+    },
+    {
+      "name": "自定义云盘源2",
+      "status": "可配置",
+      "url": "https://example.org{title}"
+    }
+  ],
+  "影视下载": [
+    {
+      "name": "IMDb详情主页",
+      "status": "资料",
+      "url": "https://imdb.com{imdb}/"
+    },
+    {
+      "name": "自定义扩展源",
+      "status": "可配置",
+      "url": "https://example.net{title}"
+    }
+  ]
+}
